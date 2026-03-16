@@ -40,6 +40,8 @@ Daily driver: **Arch Linux** 🐧 — KDE Plasma, linux-zen kernel, BlackArch to
 | Introduction to Cybersecurity | Cisco | 2024 |
 | Networking Basics | Cisco | 2024 |
 
+> 🏆 **TryHackMe — Top 2% globally** | Rank #23463 | 144 rooms completed | 16 badges
+
 ### 🚀 In Progress / Roadmap
 
 | Certificate | Issuer | Focus |
@@ -146,6 +148,8 @@ I maintain a personal lab for security research and continuous learning:
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Aleks1712&show_icons=true&theme=dark&hide_border=true)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aleks1712&layout=compact&theme=dark&hide_border=true)
 
+[![TryHackMe stats](https://tryhackme-badges.s3.amazonaws.com/Fredthenew.png)](https://tryhackme.com/p/Fredthenew)
+
 ---
 
 ## 🌍 Languages
@@ -158,7 +162,7 @@ Norwegian 🇳🇴 · English 🇬🇧 · Serbian/Croatian 🇷🇸
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aleksandar%20Vucenovic-blue?logo=linkedin)](https://linkedin.com/in/aleksandar-vucenovic)
 [![GitHub](https://img.shields.io/badge/GitHub-Aleks1712-black?logo=github)](https://github.com/Aleks1712)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Aleks1712-red?logo=tryhackme)](https://tryhackme.com/p/Aleks1712)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%202%25%20%7C%20Fredthenew-red?logo=tryhackme)](https://tryhackme.com/p/Fredthenew)
 
 ---
 
